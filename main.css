@@ -718,3 +718,16 @@ footer b {
         scroll-behavior: auto;
     }
 }
+
+.cards{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.Certificates-card img{
+    width: 200px;
+    height: 150px;
+    border-radius: 5px;
+}
